@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Student Developer</title>
+  <meta name="description" content="Portfolio of Your Name: student, builder and problem solver.">
+  <meta name="theme-color" content="#0b0d12">
+  <meta property="og:title" content="Your Name — Student Developer">
+  <meta property="og:description" content="Projects, skills and journey so far.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b0d12'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%232dd4bf' font-family='monospace'%3E%26gt%3B_%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Home"><span id="logoMark">&gt;_</span></a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="openPalette" aria-label="Open command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="eyebrow reveal"><span class="pulse"></span><span id="status">Open to opportunities</span></p>
+        <h1 class="reveal">Hi, I'm <span class="grad" id="name">Your Name</span>.</h1>
+        <p class="lead reveal">I'm a <span class="typed" id="typed"></span><span class="caret">|</span></p>
+        <p class="sub reveal" id="tagline"></p>
+        <div class="cta reveal">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn ghost" id="resumeBtn" href="#" target="_blank" rel="noopener">Résumé ↗</a>
+        </div>
+      </div>
+      <aside class="terminal reveal" aria-label="About me, terminal style">
+        <div class="term-bar"><i></i><i></i><i></i><span>~/about</span></div>
+        <pre id="termBody" aria-live="off"></pre>
+      </aside>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="reveal"><span class="num">01</span> About me</h2>
+      <div class="about-grid">
+        <div class="reveal" id="aboutText"></div>
+        <ul class="stats reveal" id="stats"></ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="reveal"><span class="num">02</span> Skills</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="reveal"><span class="num">03</span> Projects</h2>
+      <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <section id="journey" class="section">
+      <h2 class="reveal"><span class="num">04</span> Journey</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="reveal"><span class="num">05</span> Let's talk</h2>
+      <p class="big reveal">Have an idea, an internship, or a collaboration in mind? <em>My inbox is open.</em></p>
+      <div class="cta reveal">
+        <a class="btn primary" id="emailBtn" href="#">Say hello</a>
+        <button class="btn" id="copyEmail">Copy email</button>
+      </div>
+      <ul class="socials reveal" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="copy"></span>
+    <span>Tip: press <kbd>Ctrl</kbd> + <kbd>K</kbd> to navigate from the keyboard.</span>
+  </footer>
+
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command menu">
+      <input id="paletteInput" type="text" placeholder="Type a command or search…" autocomplete="off" aria-label="Search commands">
+      <ul id="paletteList" role="listbox"></ul>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
